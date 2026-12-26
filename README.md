@@ -27,7 +27,22 @@ Yeni sürüm çıkınca Miya haber verir ve sorar: şimdi, bu gece ya da sonra. 
 
 ## Gizlilik
 
-Miya senin hakkında hiçbir bilgi göndermez. İnternete yalnız yeni sürüm var mı diye bu sayfaya bakmak için bağlanır. Bunu ayarlardan kapatabilirsin.
+Miya bilgi toplamaz ve göndermez. Hesap, reklam ve sayaç yoktur.
+
+| | |
+|---|---|
+| **Okumaz** | Yazdıkların, şifrelerin, dosyaların, pencere başlıkların, panon, ekran görüntün |
+| **Anlık bakar, kaydetmez** | Farenin yeri ve düğmesi, Ctrl tuşu, pencerelerin yeri ve türü (üstlerinde gezmek için) |
+| **Kendi klasörüne yazar** | Ayarları, öğrendikleri ve hata notları (`miya_` ile başlayan dosyalar) |
+| **İnternet** | Yalnız GitHub: yeni sürüm var mı bakar, istersen indirir. GitHub her site gibi IP adresini görür. Ayarlardan kapatılır |
+
+## Güvenlik
+
+- Yalnız bu sayfadan indir. Başka yerdeki kopyalar değiştirilmiş olabilir.
+- Yönetici izni istemez. Bilgisayar açılınca başlaması için menüden sen seçmelisin.
+- Güncellemeler imzalıdır. İmzası tutmayan dosyayı yüklemez.
+- İndirdiğin `Miya.zip` dosyasının SHA-256 özetini sürüm sayfasındakiyle karşılaştırabilirsin.
+- İş bilgisayarına kurmadan önce bilgi işleme sor.
 
 ## Lisans
 
