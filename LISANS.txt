@@ -1,0 +1,28 @@
+MİYA KULLANIM LİSANSI
+Telif hakkı (c) 2026 samet3474. Tüm hakları saklıdır.
+
+1. Miya ücretsizdir. Kişisel bilgisayarında, okulda ya da işyerinde
+   istediğin kadar kurup kullanabilirsin.
+2. Miya'yı başkalarına verebilirsin. Bunu değiştirmeden, bu lisans
+   dosyasıyla birlikte ve ücretsiz yaparsın.
+3. Şunlar için yazılı izin gerekir: satmak ya da kiralamak, bir ürünün
+   parçası yapmak, değiştirip dağıtmak, içindeki kedi görsellerini ya da
+   dosyaları çıkarıp başka yerde kullanmak, programı kaynak koduna
+   geri çevirmek.
+4. Miya'nın ekran görüntüsünü ve videosunu paylaşmak serbesttir.
+5. Miya olduğu gibi sunulur, garanti verilmez. Kullanımından doğan
+   zararlardan yapımcı sorumlu tutulamaz.
+
+----------------------------------------------------------------------
+
+MIYA FREEWARE LICENSE
+Copyright (c) 2026 samet3474. All rights reserved.
+
+1. Miya is free of charge for personal, school and workplace use.
+2. You may share it, free of charge, unmodified and with this license.
+3. Written permission is required to sell or rent it, bundle it with a
+   product, distribute modified versions, extract and reuse its cat
+   artwork or other files, or reverse engineer it.
+4. You may publish screenshots and videos of Miya.
+5. Miya is provided "as is", without warranty of any kind. The author is
+   not liable for any damages arising from its use.
